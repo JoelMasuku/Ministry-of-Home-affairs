@@ -1,0 +1,551 @@
+// import React from "react";
+
+// export default function BootstrapModalExample() {
+//   return (
+//     <div className="p-3">
+//       {/* Button trigger modal */}
+//       <button
+//         type="button"
+//         className="btn btn-primary"
+//         data-bs-toggle="modal"
+//         data-bs-target="#myModal"
+//       >
+//         Open Popup
+//       </button>
+
+//       {/* Modal */}
+//       <div
+//         className="modal fade"
+//         id="myModal"
+//         tabIndex="-1"
+//         aria-labelledby="myModalLabel"
+//         aria-hidden="true"
+//       >
+//         <div className="modal-dialog">
+//           <div className="modal-content">
+//             <div className="modal-header">
+//               <h5 className="modal-title" id="myModalLabel">
+//                 Bootstrap 5 Modal
+//               </h5>
+//               <button
+//                 type="button"
+//                 className="btn-close"
+//                 data-bs-dismiss="modal"
+//                 aria-label="Close"
+//               ></button>
+//             </div>
+//             <div className="modal-body">
+//               This is a simple pop-up UI using React and Bootstrap 5.
+//             </div>
+//             <div className="modal-footer">
+//               <button
+//                 type="button"
+//                 className="btn btn-secondary"
+//                 data-bs-dismiss="modal"
+//               >
+//                 Close
+//               </button>
+//               <button type="button" className="btn btn-primary">
+//                 Save changes
+//               </button>
+//             </div>
+//           </div>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// }
+
+// import React, { useState } from "react";
+
+// export default function PopupExample() {
+//   const [isOpen, setIsOpen] = useState(false);
+
+//   const openPopup = () => setIsOpen(true);
+//   const closePopup = () => setIsOpen(false);
+
+//   return (
+//     <div style={{ padding: "2rem" }}>
+//       <button
+//         onClick={openPopup}
+//         style={{
+//           padding: "10px 20px",
+//           backgroundColor: "#007bff",
+//           color: "#fff",
+//           border: "none",
+//           borderRadius: "6px",
+//           cursor: "pointer",
+//         }}
+//       >
+//         Show Popup
+//       </button>
+
+//       {isOpen && (
+//         <div
+//           style={{
+//             position: "fixed",
+//             top: 0,
+//             left: 0,
+//             width: "100%",
+//             height: "100%",
+//             backgroundColor: "rgba(0,0,0,0.5)",
+//             display: "flex",
+//             alignItems: "center",
+//             justifyContent: "center",
+//           }}
+//         >
+//           <div
+//             style={{
+//               background: "#fff",
+//               padding: "2rem",
+//               borderRadius: "10px",
+//               minWidth: "250px",
+//               textAlign: "center",
+//             }}
+//           >
+//             <h2>Hello!</h2>
+//             <p>This is a simple pop-up modal.</p>
+//             <button
+//               onClick={closePopup}
+//               style={{
+//                 marginTop: "1rem",
+//                 padding: "8px 16px",
+//                 backgroundColor: "#dc3545",
+//                 color: "#fff",
+//                 border: "none",
+//                 borderRadius: "6px",
+//                 cursor: "pointer",
+//               }}
+//             >
+//               Close
+//             </button>
+//           </div>
+//         </div>
+//       )}
+//     </div>
+//   );
+// }
+
+
+
+
+
+// import React, { useState } from 'react';
+// import { Modal, Button, Navbar, Nav } from 'react-bootstrap';
+
+// const App = () => {
+//   const [show, setShow] = useState(false);
+
+//   const handleClose = () => setShow(false);
+//   const handleShow = () => setShow(true);
+
+//   return (
+//     <div className="container mt-5">
+//       <Button variant="primary" onClick={handleShow}>
+//         Open Modal
+//       </Button>
+
+//       <Modal show={show} onHide={handleClose}>
+//         <Modal.Header closeButton>
+//           <Modal.Title>My Modal</Modal.Title>
+//         </Modal.Header>
+//         <Modal.Body>
+//           <Navbar bg="light" expand="lg">
+//             <Navbar.Brand href="#home">Navbar</Navbar.Brand>
+//             <Navbar.Toggle aria-controls="basic-navbar-nav" />
+//             <Navbar.Collapse id="basic-navbar-nav">
+//               <Nav className="me-auto">
+//                 <Nav.Link href="#content">Content</Nav.Link>
+//                 <Nav.Link href="#about">About</Nav.Link>
+//               </Nav>
+//             </Navbar.Collapse>
+//           </Navbar>
+//           <div className="mt-3">
+//             <h5>Welcome to the Modal!</h5>
+//             <p>This is some content inside the modal.</p>
+//           </div>
+//         </Modal.Body>
+//       </Modal>
+//     </div>
+//   );
+// };
+
+// export default App;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// const fetchData = async () => {
+//   try {
+//     const response = await axios.get('YOUR_BACKEND_URL_HERE');
+//     console.log(response.data); // Handle the data as needed
+//   } catch (error) {
+//     console.error('Error fetching data:', error);
+//   }
+// };
+
+
+// const sendData = async (data) => {
+//   try {
+//     const response = await axios.post('YOUR_BACKEND_URL_HERE', data);
+//     console.log(response.data); // Handle the response from the server
+//   } catch (error) {
+//     console.error('Error sending data:', error);
+//   }
+// };
+
+// // Example usage:
+// const dataToSend = {
+//   name: 'John Doe',
+//   email: 'john@example.com',
+// };
+// sendData(dataToSend);
+
+
+// On Sat, Sep 20, 2025, 3:05 PM Joel Joel <masukujoel4@gmail.com> wrote:
+// import React, { useState, useEffect } from 'react';
+// import { Button, Modal, Navbar, Nav } from 'react-bootstrap';
+// import axios from 'axios';
+// import 'bootstrap/dist/css/bootstrap.min.css';
+
+// const MyComponent = () => {
+//   const [show, setShow] = useState(false);
+//   const [data, setData] = useState([]);
+
+//   const handleClose = () => setShow(false);
+//   const handleShow = () => setShow(true);
+
+//   const fetchData = async () => {
+//     try {
+//       const response = await axios.get('YOUR_BACKEND_URL_HERE'); // Update with your backend URL
+//       setData(response.data);
+//     } catch (error) {
+//       console.error('Error fetching data:', error);
+//     }
+//   };
+
+//   return (
+//     <>
+//       <Button variant="primary" onClick={handleShow}>
+//         Show Popup
+//       </Button>
+
+//       <Modal show={show} onHide={handleClose}>
+//         <Modal.Header closeButton>
+//           <Modal.Title>Popup UI</Modal.Title>
+//         </Modal.Header>
+//         <Modal.Body>
+//           <Navbar bg="light" expand="lg">
+//             <Navbar.Brand href="#home">Navbar</Navbar.Brand>
+//             <Navbar.Toggle aria-controls="basic-navbar-nav" />
+//             <Navbar.Collapse id="basic-navbar-nav">
+//               <Nav className="me-auto">
+//                 <Nav.Link href="#review">Under Review</Nav.Link>
+//                 <Nav.Link href="#approved">Approved</Nav.Link>
+//                 <Nav.Link href="#ready">Ready for Collection</Nav.Link>
+//                 <Nav.Link href="#collected">Collected</Nav.Link>
+//                 <Nav.Link href="#rejected">Rejected</Nav.Link>
+//               </Nav>
+//             </Navbar.Collapse>
+//           </Navbar>
+//           <Button variant="secondary" onClick={fetchData}>
+//             Fetch Data
+//           </Button>
+//           <div className="mt-3">
+//             {data.length > 0 ? (
+//               <ul>
+//                 {data.map((item, index) => (
+//                   <li key={index}>{item.name}</li> // Adjust the property as per your data structure
+//                 ))}
+//               </ul>
+//             ) : (
+//               <p>No data available.</p>
+//             )}
+//           </div>
+//         </Modal.Body>
+//       </Modal>
+//     </>
+//   );
+// };
+
+// export default MyComponent;
+
+
+// On Sat, Sep 20, 2025, 2:42 PM Joel Joel <masukujoel4@gmail.com> wrote:
+// import React, { useState } from 'react';
+// import { Modal, Button, Navbar, Nav } from 'react-bootstrap';
+
+// const App = () => {
+//   const [show, setShow] = useState(false);
+
+//   const handleClose = () => setShow(false);
+//   const handleShow = () => setShow(true);
+
+//   return (
+//     <div className="container mt-5">
+//       <Button variant="primary" onClick={handleShow}>
+//         Open Modal
+//       </Button>
+
+//       <Modal show={show} onHide={handleClose}>
+//         <Modal.Header closeButton>
+//           <Modal.Title>My Modal</Modal.Title>
+//         </Modal.Header>
+//         <Modal.Body>
+//           <Navbar bg="light" expand="lg">
+//             <Navbar.Brand href="#home">Navbar</Navbar.Brand>
+//             <Navbar.Toggle aria-controls="basic-navbar-nav" />
+//             <Navbar.Collapse id="basic-navbar-nav">
+//               <Nav className="me-auto">
+//                 <Nav.Link href="#content">Content</Nav.Link>
+//                 <Nav.Link href="#about">About</Nav.Link>
+//               </Nav>
+//             </Navbar.Collapse>
+//           </Navbar>
+//           <div className="mt-3">
+//             <h5>Welcome to the Modal!</h5>
+//             <p>This is some content inside the modal.</p>
+//           </div>
+//         </Modal.Body>
+//       </Modal>
+//     </div>
+//   );
+// };
+
+// export default App;
+
+
+// On Sat, Sep 20, 2025, 2:39 PM Joel Joel <masukujoel4@gmail.com> wrote:
+// import React from "react";
+
+// export default function BootstrapModalExample() {
+//   return (
+//     <div className="p-3">
+//       {/* Button trigger modal */}
+//       <button
+//         type="button"
+//         className="btn btn-primary"
+//         data-bs-toggle="modal"
+//         data-bs-target="#myModal"
+//       >
+//         Open Popup
+//       </button>
+
+//       {/* Modal */}
+//       <div
+//         className="modal fade"
+//         id="myModal"
+//         tabIndex="-1"
+//         aria-labelledby="myModalLabel"
+//         aria-hidden="true"
+//       >
+//         <div className="modal-dialog">
+//           <div className="modal-content">
+//             <div className="modal-header">
+//               <h5 className="modal-title" id="myModalLabel">
+//                 Bootstrap 5 Modal
+//               </h5>
+//               <button
+//                 type="button"
+//                 className="btn-close"
+//                 data-bs-dismiss="modal"
+//                 aria-label="Close"
+//               ></button>
+//             </div>
+//             <div className="modal-body">
+//               This is a simple pop-up UI using React and Bootstrap 5.
+//             </div>
+//             <div className="modal-footer">
+//               <button
+//                 type="button"
+//                 className="btn btn-secondary"
+//                 data-bs-dismiss="modal"
+//               >
+//                 Close
+//               </button>
+//               <button type="button" className="btn btn-primary">
+//                 Save changes
+//               </button>
+//             </div>
+//           </div>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// }
+
+// import React, { useState } from "react";
+
+// export default function PopupExample() {
+//   const [isOpen, setIsOpen] = useState(false);
+
+//   const openPopup = () => setIsOpen(true);
+//   const closePopup = () => setIsOpen(false);
+
+//   return (
+//     <div style={{ padding: "2rem" }}>
+//       <button
+//         onClick={openPopup}
+//         style={{
+//           padding: "10px 20px",
+//           backgroundColor: "#007bff",
+//           color: "#fff",
+//           border: "none",
+//           borderRadius: "6px",
+//           cursor: "pointer",
+//         }}
+//       >
+//         Show Popup
+//       </button>
+
+//       {isOpen && (
+//         <div
+//           style={{
+//             position: "fixed",
+//             top: 0,
+//             left: 0,
+//             width: "100%",
+//             height: "100%",
+//             backgroundColor: "rgba(0,0,0,0.5)",
+//             display: "flex",
+//             alignItems: "center",
+//             justifyContent: "center",
+//           }}
+//         >
+//           <div
+//             style={{
+//               background: "#fff",
+//               padding: "2rem",
+//               borderRadius: "10px",
+//               minWidth: "250px",
+//               textAlign: "center",
+//             }}
+//           >
+//             <h2>Hello!</h2>
+//             <p>This is a simple pop-up modal.</p>
+//             <button
+//               onClick={closePopup}
+//               style={{
+//                 marginTop: "1rem",
+//                 padding: "8px 16px",
+//                 backgroundColor: "#dc3545",
+//                 color: "#fff",
+//                 border: "none",
+//                 borderRadius: "6px",
+//                 cursor: "pointer",
+//               }}
+//             >
+//               Close
+//             </button>
+//           </div>
+//         </div>
+//       )}
+//     </div>
+//   );
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import React, { useState } from 'react';
+// import axios from 'axios';
+
+// const UserForm = () => {
+//   const [firstName, setFirstName] = useState('');
+//   const [lastName, setLastName] = useState('');
+//   const [email, setEmail] = useState('');
+
+//   const handleSubmit = async (e) => {
+//     e.preventDefault(); // Prevent default form submission
+
+//     const dataToSend = {
+//       first_name: firstName, // Matches Django model field
+//       last_name: lastName,   // Matches Django model field
+//       email: email,          // Matches Django model field
+//     };
+
+//     try {
+//       const response = await axios.post('YOUR_BACKEND_URL_HERE', dataToSend);
+//       console.log(response.data); // Handle the response
+//     } catch (error) {
+//       console.error('Error sending data:', error);
+//     }
+//   };
+
+//   return (
+//     <form onSubmit={handleSubmit}>
+//       <div>
+//         <label>First Name:</label>
+//         <input
+//           type="text"
+//           value={firstName}
+//           onChange={(e) => setFirstName(e.target.value)}
+//           required
+//         />
+//       </div>
+//       <div>
+//         <label>Last Name:</label>
+//         <input
+//           type="text"
+//           value={lastName}
+//           onChange={(e) => setLastName(e.target.value)}
+//           required
+//         />
+//       </div>
+//       <div>
+//         <label>Email:</label>
+//         <input
+//           type="email"
+//           value={email}
+//           onChange={(e) => setEmail(e.target.value)}
+//           required
+//         />
+//       </div>
+//       <button type="submit">Submit</button>
+//     </form>
+//   );
+// };
+
+// export default UserForm;

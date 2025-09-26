@@ -1,0 +1,15 @@
+.table-header {
+    background-color: #f8f9fa;
+    font-weight: bold;
+  }
+  
+  .modal-content {
+    border-radius: 10px;
+  }
+  
+  .qr-image {
+    max-height: 150px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
